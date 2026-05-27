@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torre Encino - Departamentos en Renta</title>
+    <!-- Tailwind CSS para los estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Tipografías más elegantes y premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS (Para el carrusel de imágenes deslizable) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        /* Aplicación de las tipografías */
+        body {
+            font-family: 'Montserrat', sans-serif; /* Fuente limpia para lectura */
+            background-color: #f3f4f6;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif; /* Fuente elegante para títulos */
+        }
+        
+        /* Estilos del carrusel de imágenes */
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+        .swiper-slide {
+            background-position: center;
+            background-size: cover;
+            position: relative;
+        }
+        /* Sombra oscura sobre las fotos para que el texto blanco se lea perfecto */
+        .slide-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.8) 100%);
+        }
+        /* Color de los puntitos del carrusel */
+        .swiper-pagination-bullet-active {
+            background-color: #10b981 !important; /* Verde esmeralda */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800 pb-20">
+
+    <!-- Contenedor Principal (Estilo Móvil / Tarjeta) -->
+    <div class="max-w-lg mx-auto bg-white min-h-screen shadow-xl relative overflow-hidden">
+        
+        <!-- Encabezado con Carrusel de Imágenes -->
+        <header class="h-[22rem] relative">
+            
+            <!-- Carrusel Swiper -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <!-- FOTO 1 -->
+                    <div class="swiper-slide" style="background-image: url('https://i.ibb.co/LzBLXwKF/Whats-App-Image-2026-05-27-at-8-04-14-AM.jpg');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    
+                    <!-- FOTO 2 -->
+                    <div class="swiper-slide" style="background-image: url('https://i.ibb.co/CpLVWnHL/Whats-App-Image-2026-05-27-at-8-04-14-AM-1.jpg');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    
+                    <!-- FOTO 3 -->
+                    <div class="swiper-slide" style="background-image: url('https://i.ibb.co/C3kw0BGf/Whats-App-Image-2026-05-27-at-8-04-14-AM-3.jpg');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <!-- Puntitos de paginación -->
+                <div class="swiper-pagination mb-2"></div>
+            </div>
+
+            <!-- Etiquetas flotantes (Siempre visibles sobre las fotos) -->
+            <div class="absolute top-4 left-4 z-10 bg-white/95 backdrop-blur-sm px-4 py-1.5 rounded-full text-sm font-bold text-emerald-800 shadow-md border border-gray-100">
+                <i class="fa-solid fa-tree mr-1"></i> Torre Encino
+            </div>
+            <div class="absolute top-4 right-4 z-10 bg-emerald-500 text-white px-3 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide shadow-md animate-pulse">
+                ¡Nuevos!
+            </div>
+            
+            <!-- Texto principal sobre el carrusel -->
+            <div class="absolute bottom-8 left-6 right-6 z-10 text-white pointer-events-none">
+                <h1 class="text-3xl md:text-4xl font-bold leading-tight mb-2">Departamentos en Renta</h1>
+                <p class="text-emerald-100 font-medium text-lg font-sans flex items-center">
+                    <i class="fa-solid fa-location-dot mr-2"></i> La Cañada, Zolotepec.
+                </p>
+                <!-- Indicador para el usuario de que puede deslizar -->
+                <div class="flex items-center text-white/70 text-xs mt-3 bg-black/30 w-fit px-3 py-1 rounded-full backdrop-blur-sm">
+                    <i class="fa-solid fa-hand-pointer mr-2"></i> Desliza para ver más
+                </div>
+            </div>
+        </header>
+
+        <!-- Cuerpo del contenido -->
+        <main class="p-6">
+            
+            <!-- Etiqueta de principal beneficio -->
+            <div class="bg-emerald-50 border border-emerald-100 rounded-xl p-5 mb-8 flex items-start space-x-4 shadow-sm">
+                <div class="bg-emerald-500 text-white rounded-full w-12 h-12 flex items-center justify-center flex-shrink-0 mt-1 shadow-md">
+                    <i class="fa-solid fa-check-double text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-emerald-900 text-xl mb-1">¡Servicios Incluidos!</h3>
+                    <p class="text-emerald-800 text-sm leading-relaxed">Tu renta ya incluye <strong>luz, agua caliente e internet de alta velocidad</strong>. Olvídate de pagar recibos extra a fin de mes.</p>
+                </div>
+            </div>
+
+            <!-- Descripción -->
+            <div class="mb-10">
+                <h2 class="text-2xl font-bold mb-4 text-gray-900 border-b-2 border-emerald-100 pb-2">El espacio perfecto para ti</h2>
+                <p class="text-gray-600 leading-relaxed text-[15px]">
+                    Departamentos completamente nuevos, listos para habitar. Ideales para estudiantes, parejas, profesionistas o familias pequeñas (3-4 integrantes). Disfruta de un ambiente tranquilo con una excelente vista a la naturaleza.
+                </p>
+            </div>
+
+            <!-- Características Grid -->
+            <h2 class="text-2xl font-bold mb-5 text-gray-900 border-b-2 border-emerald-100 pb-2">Características</h2>
+            <div class="grid grid-cols-2 gap-4 mb-10">
+                <div class="flex items-center text-gray-700 bg-white shadow-sm p-4 rounded-xl border border-gray-100 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-bed text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-semibold">1 ó 2 recámaras</span>
+                </div>
+                <div class="flex items-center text-gray-700 bg-white shadow-sm p-4 rounded-xl border border-gray-100 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-bath text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-semibold">1 baño completo</span>
+                </div>
+                <div class="flex items-center text-gray-700 bg-white shadow-sm p-4 rounded-xl border border-gray-100 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-utensils text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-semibold">Cocina equipada</span>
+                </div>
+                <div class="flex items-center text-gray-700 bg-white shadow-sm p-4 rounded-xl border border-gray-100 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-couch text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-semibold">Sala / comedor</span>
+                </div>
+                <div class="flex items-center text-gray-700 bg-white shadow-sm p-4 rounded-xl border border-gray-100 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-jug-detergent text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-semibold">Área de lavado</span>
+                </div>
+                <div class="flex items-center text-gray-700 bg-emerald-50 shadow-sm p-4 rounded-xl border border-emerald-200 transition-transform hover:scale-105">
+                    <i class="fa-solid fa-wifi text-emerald-600 text-xl w-8 text-center mr-2"></i>
+                    <span class="text-sm font-bold text-emerald-800">Internet Incluido</span>
+                </div>
+            </div>
+
+            <!-- Ventajas de Ubicación -->
+            <h2 class="text-2xl font-bold mb-5 text-gray-900 border-b-2 border-emerald-100 pb-2">Ventajas y Ubicación</h2>
+            <ul class="space-y-4 mb-10">
+                <li class="flex items-start bg-gray-50 p-3 rounded-lg border border-gray-100">
+                    <i class="fa-solid fa-shield-halved text-emerald-500 mt-1 mr-4 text-lg"></i>
+                    <span class="text-gray-700 text-sm font-medium">Zona muy tranquila y segura para vivir en paz.</span>
+                </li>
+                <li class="flex items-start bg-gray-50 p-3 rounded-lg border border-gray-100">
+                    <i class="fa-solid fa-graduation-cap text-emerald-500 mt-1 mr-4 text-lg"></i>
+                    <span class="text-gray-700 text-sm font-medium">Cercanía directa a la universidad <strong>UBBJ</strong>.</span>
+                </li>
+                <li class="flex items-start bg-gray-50 p-3 rounded-lg border border-gray-100">
+                    <i class="fa-solid fa-plane-departure text-emerald-500 mt-1 mr-4 text-lg"></i>
+                    <span class="text-gray-700 text-sm font-medium">A solo 30 minutos del <strong>Aeropuerto de Toluca</strong>.</span>
+                </li>
+                <li class="flex items-start bg-gray-50 p-3 rounded-lg border border-gray-100">
+                    <i class="fa-solid fa-mountain-sun text-emerald-500 mt-1 mr-4 text-lg"></i>
+                    <span class="text-gray-700 text-sm font-medium">Excelente vista panorámica hacia la naturaleza.</span>
+                </li>
+            </ul>
+
+            <!-- Mapa -->
+            <div class="bg-gray-50 rounded-2xl p-6 text-center mb-6 border border-gray-200 shadow-inner">
+                <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3 shadow-sm">
+                    <i class="fa-solid fa-map-location-dot text-3xl text-emerald-600"></i>
+                </div>
+                <h4 class="font-bold text-gray-900 text-lg">Ubicación Exacta</h4>
+                <p class="text-sm text-gray-500 mb-4 font-medium">La Cañada Zolotepec, Xonacatlán.</p>
+                <a href="https://maps.app.goo.gl/fg7T5fcFjkw8PWzz8" target="_blank" class="inline-flex items-center justify-center w-full bg-white border-2 border-gray-200 text-gray-800 font-bold py-3 px-4 rounded-xl shadow-sm hover:border-emerald-500 hover:text-emerald-700 transition-colors">
+                    <i class="fa-solid fa-location-arrow mr-2 text-emerald-600"></i> Abrir en Google Maps
+                </a>
+            </div>
+
+        </main>
+
+        <!-- Barra flotante inferior para Contacto -->
+        <div class="fixed bottom-0 left-0 w-full z-50 flex justify-center pb-5 px-4 pointer-events-none">
+            <div class="w-full max-w-lg pointer-events-auto">
+                <a href="https://wa.me/527205915277?text=Hola,%20vi%20la%20información%20de%20Torre%20Encino%20y%20me%20gustaría%20saber%20más%20sobre%20los%20departamentos%20en%20renta." 
+                   target="_blank" 
+                   class="bg-[#25D366] hover:bg-[#1ebe57] text-white w-full py-4 px-6 rounded-2xl shadow-2xl flex items-center justify-center text-lg font-bold transition-all transform hover:scale-[1.03] border-b-4 border-green-700 active:border-b-0 active:translate-y-1">
+                    <i class="fa-brands fa-whatsapp text-3xl mr-3"></i>
+                    Pedir Informes Ahora
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Swiper JS (Script necesario para el carrusel) -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Configuración del Carrusel -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true, /* Para que las imágenes vuelvan a empezar al llegar a la última */
+            grabCursor: true, /* Muestra una manita para indicar que se puede arrastrar */
+            autoplay: {
+                delay: 3500, /* Cambia de foto cada 3.5 segundos */
+                disableOnInteraction: false, /* Sigue cambiando automático aunque el usuario lo toque */
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                dynamicBullets: true, /* Puntitos animados en la base de la foto */
+            },
+        });
+    </script>
+</body>
+</html>
